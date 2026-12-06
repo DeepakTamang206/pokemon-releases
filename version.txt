@@ -1,3 +1,3 @@
-v1.0.2
-https://cdn.jsdelivr.net/gh/DeepakTamang206/pokemon-releases@98b38f8/game.zip
-Pokemon Dark Dungeon v1.0.2 - Audio and Update Engine Overhaul
+v1.0.3
+https://cdn.jsdelivr.net/gh/DeepakTamang206/pokemon-releases@68a6205/game.zip
+Pokemon Advance: Adventures of the Cosmos v1.0.3 - Updated Controls Guide and Auto-Updater
