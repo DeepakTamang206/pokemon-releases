@@ -1,3 +1,3 @@
-v1.0.4
-https://raw.githubusercontent.com/DeepakTamang206/pokemon-releases/355d6bc/game.zip
-Pokemon Advance: Adventures of the Cosmos v1.0.4 - Speech Interrupt System
+v1.0.5
+https://raw.githubusercontent.com/DeepakTamang206/pokemon-releases/fb1cbc9/game.zip
+Pokemon Advance: Adventures of the Cosmos v1.0.5 - Exit Confirm, Alt+F4, Sound Updater
